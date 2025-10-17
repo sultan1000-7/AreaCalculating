@@ -1,1 +1,4 @@
 FastAPI[all]
+pydantic[all]
+pytest
+requests
